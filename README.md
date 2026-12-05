@@ -2,7 +2,8 @@
 
 PRISM is a Python-based EV battery thermal fault detection system. It monitors battery temperature, detects thermal faults early using machine learning, and adapts vehicle operation to temperature and charge conditions, making EV battery monitoring safer and more reliable.
 
-## Hardware Setup <img width="812" height="407" alt="image" src="https://github.com/user-attachments/assets/fd915a11-4611-4bf9-b082-a69c39bd3958" />
+## Hardware Setup 
+<img width="812" height="407" alt="image" src="https://github.com/user-attachments/assets/fd915a11-4611-4bf9-b082-a69c39bd3958" />
 
 ## 🚀 Features
 
